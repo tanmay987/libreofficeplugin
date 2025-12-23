@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description
+  xmlns="http://openoffice.org/extensions/description/2006"
+  identifier="org.example.tracker"
+  version="1.0">
+
+  <display-name>
+    <name>Tracker</name>
+  </display-name>
+
+  <extension-description>
+    <src lang="en">Track text changes in LibreOffice documents</src>
+  </extension-description>
+
+</description>
