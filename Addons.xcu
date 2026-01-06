@@ -15,6 +15,17 @@
           <value>_self</value>
         </prop>
         <node oor:name="Submenu">
+          <node oor:name="m0" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:org.example.myextension.JobExecutor?Settings</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Settings (API Key)</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
           <node oor:name="m1" oor:op="replace">
             <prop oor:name="URL" oor:type="xs:string">
               <value>service:org.example.myextension.JobExecutor?StartTracking</value>
@@ -65,6 +76,17 @@
             </prop>
             <prop oor:name="Title" oor:type="xs:string">
               <value xml:lang="en">Reject All Changes</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
+          <node oor:name="m6" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:org.example.myextension.JobExecutor?EditWithAI</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Edit with AI</value>
             </prop>
             <prop oor:name="Target" oor:type="xs:string">
               <value>_self</value>
